@@ -1,0 +1,210 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Juana Pérez",
+      "email": "juana.perez@email.com",
+      "password": "123456",
+      "role": "cliente",
+      "avatar": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/zujm10b2_expires_30_days.png",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "isActive": true,
+      "userProfile": {
+        "score": 742,
+        "scoreLevel": "Muy Bueno",
+        "scorePercentile": 82,
+        "totalIncome": 8240,
+        "savings": 14200,
+        "expenses": 3450,
+        "incomeVariation": 12,
+        "savingsVariation": 5.2,
+        "expensesVariation": -1.2,
+        "lastUpdate": "Sep 2025"
+      },
+      "creditBreakdown": {
+        "paymentHistory": {
+          "percentage": 98,
+          "label": "Pagos a tiempo en los últimos 24 meses",
+          "status": "Excelente",
+          "color": "#22C55E"
+        },
+        "creditUsage": {
+          "percentage": 65,
+          "label": "Porcentaje de cupos utilizados",
+          "status": "Bueno",
+          "color": "#F59E0B"
+        },
+        "accountAge": {
+          "years": 5.4,
+          "label": "Antigüedad promedio de productos",
+          "status": "Bueno",
+          "color": "#F59E0B"
+        }
+      },
+      "creditHistory": {
+        "week": {
+          "dates": ["Lun", "Mar", "Mie", "Jue", "Vie", "Sab", "Dom"],
+          "scores": [720, 730, 735, 740, 742, 742, 742]
+        },
+        "month": {
+          "dates": ["Sem 1", "Sem 2", "Sem 3", "Sem 4"],
+          "scores": [735, 738, 740, 742]
+        },
+        "year": {
+          "dates": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
+          "scores": [680, 690, 700, 710, 720, 730, 735, 738, 740, 741, 742, 742]
+        }
+      }
+    },
+    {
+      "id": "2",
+      "name": "Carlos Mendoza",
+      "email": "carlos.mendoza@email.com",
+      "password": "123456",
+      "role": "cliente",
+      "avatar": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/u3mlki2s_expires_30_days.png",
+      "createdAt": "2024-02-20T10:00:00Z",
+      "isActive": true,
+      "userProfile": {
+        "score": 685,
+        "scoreLevel": "Bueno",
+        "scorePercentile": 65,
+        "totalIncome": 12500,
+        "savings": 8500,
+        "expenses": 4200,
+        "incomeVariation": 8,
+        "savingsVariation": 3.5,
+        "expensesVariation": -2.1,
+        "lastUpdate": "Sep 2025"
+      },
+      "creditBreakdown": {
+        "paymentHistory": {
+          "percentage": 85,
+          "label": "Pagos a tiempo en los últimos 24 meses",
+          "status": "Bueno",
+          "color": "#F59E0B"
+        },
+        "creditUsage": {
+          "percentage": 45,
+          "label": "Porcentaje de cupos utilizados",
+          "status": "Bueno",
+          "color": "#F59E0B"
+        },
+        "accountAge": {
+          "years": 3.2,
+          "label": "Antigüedad promedio de productos",
+          "status": "Regular",
+          "color": "#F97316"
+        }
+      },
+      "creditHistory": {
+        "week": {
+          "dates": ["Lun", "Mar", "Mie", "Jue", "Vie", "Sab", "Dom"],
+          "scores": [670, 675, 680, 682, 683, 684, 685]
+        },
+        "month": {
+          "dates": ["Sem 1", "Sem 2", "Sem 3", "Sem 4"],
+          "scores": [670, 678, 682, 685]
+        },
+        "year": {
+          "dates": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
+          "scores": [620, 630, 640, 650, 660, 665, 670, 675, 680, 682, 683, 685]
+        }
+      }
+    },
+    {
+      "id": "3",
+      "name": "María Rodríguez",
+      "email": "maria.rodriguez@email.com",
+      "password": "123456",
+      "role": "cliente",
+      "avatar": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/placeholder_avatar.png",
+      "createdAt": "2024-03-10T10:00:00Z",
+      "isActive": true,
+      "userProfile": {
+        "score": 815,
+        "scoreLevel": "Excelente",
+        "scorePercentile": 95,
+        "totalIncome": 18500,
+        "savings": 32500,
+        "expenses": 5800,
+        "incomeVariation": 15,
+        "savingsVariation": 8.2,
+        "expensesVariation": 1.5,
+        "lastUpdate": "Sep 2025"
+      },
+      "creditBreakdown": {
+        "paymentHistory": {
+          "percentage": 100,
+          "label": "Pagos a tiempo en los últimos 24 meses",
+          "status": "Excelente",
+          "color": "#22C55E"
+        },
+        "creditUsage": {
+          "percentage": 15,
+          "label": "Porcentaje de cupos utilizados",
+          "status": "Excelente",
+          "color": "#22C55E"
+        },
+        "accountAge": {
+          "years": 8.5,
+          "label": "Antigüedad promedio de productos",
+          "status": "Excelente",
+          "color": "#22C55E"
+        }
+      },
+      "creditHistory": {
+        "week": {
+          "dates": ["Lun", "Mar", "Mie", "Jue", "Vie", "Sab", "Dom"],
+          "scores": [810, 812, 813, 814, 814, 815, 815]
+        },
+        "month": {
+          "dates": ["Sem 1", "Sem 2", "Sem 3", "Sem 4"],
+          "scores": [805, 808, 812, 815]
+        },
+        "year": {
+          "dates": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
+          "scores": [780, 785, 790, 795, 800, 805, 808, 810, 812, 813, 814, 815]
+        }
+      }
+    },
+    {
+      "id": "4",
+      "name": "Empresa Demo",
+      "email": "empresa@creditolibre.com",
+      "password": "123456",
+      "role": "empresa",
+      "avatar": null,
+      "createdAt": "2024-01-10T10:00:00Z",
+      "isActive": true,
+      "companyProfile": {
+        "name": "Empresa Demo",
+        "rfc": "DEMO123456XYZ",
+        "industry": "Tecnología",
+        "employees": 50,
+        "foundedYear": 2020
+      }
+    },
+    {
+      "id": "5",
+      "name": "Admin Sistema",
+      "email": "admin@creditolibre.com",
+      "password": "123456",
+      "role": "admin",
+      "avatar": null,
+      "createdAt": "2024-01-01T10:00:00Z",
+      "isActive": true,
+      "adminProfile": {
+        "permissions": ["all"],
+        "level": "super_admin"
+      }
+    }
+  ],
+  "scoreLevels": {
+    "800-850": { "label": "Excelente", "color": "#22C55E", "description": "Excelente historial crediticio" },
+    "700-799": { "label": "Muy Bueno", "color": "#22C55E", "description": "Muy buen historial crediticio" },
+    "600-699": { "label": "Bueno", "color": "#F59E0B", "description": "Buen historial crediticio" },
+    "500-599": { "label": "Regular", "color": "#F97316", "description": "Historial crediticio regular" },
+    "300-499": { "label": "Mejorable", "color": "#EF4444", "description": "Historial crediticio mejorable" }
+  }
+}

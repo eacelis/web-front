@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --font-syne: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-dm-sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dm-sans);
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-dm-sans);
+}
+
+.cl-nav { position: sticky; top: 0; z-index: 100; background: #f4f7f4; border-bottom: 1px solid rgba(19,236,19,0.12); }
+.cl-nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.cl-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; cursor: pointer; }
+.cl-logo-icon { width: 40px; height: 40px; border-radius: 10px; background: #13ec13; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(19,236,19,0.25); font-size: 20px; }
+.cl-logo-text { font-family: 'Syne', sans-serif; font-size: 1.35rem; font-weight: 800; background: linear-gradient(135deg, #0f172a 0%, #475569 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.cl-nav-links { display: flex; gap: 2rem; list-style: none; }
+.cl-nav-links a { font-size: 0.92rem; font-weight: 500; color: #475569; text-decoration: none; transition: color 0.2s; }
+.cl-nav-links a:hover, .cl-nav-links a.active { color: #13ec13; }
+.cl-nav-actions { display: flex; align-items: center; gap: 1rem; }
+.cl-btn-ghost { background: none; border: none; cursor: pointer; font-size: 0.9rem; font-weight: 600; color: #334155; padding: 0.5rem 1rem; transition: color 0.2s; }
+.cl-btn-ghost:hover { color: #13ec13; }
+.cl-btn-primary { background: #13ec13; border: none; cursor: pointer; font-size: 0.875rem; font-weight: 700; color: #0f172a; padding: 0.625rem 1.5rem; border-radius: 10px; transition: all 0.2s; box-shadow: 0 2px 8px rgba(19,236,19,0.25); }
+.cl-btn-primary:hover { transform: scale(1.04); opacity: 0.92; }
+.cl-footer { background: #fff; border-top: 1px solid #e2e8f0; padding: 4rem 2rem 2rem; }
+.cl-footer-inner { max-width: 1200px; margin: 0 auto; }
+.cl-footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+.cl-footer-brand p { font-size: 0.9rem; color: #64748b; max-width: 260px; line-height: 1.65; margin: 1rem 0 1.5rem; }
+.cl-footer-socials { display: flex; gap: 10px; }
+.cl-social { width: 38px; height: 38px; border-radius: 10px; background: #f1f5f9; display: flex; align-items: center; justify-content: center; color: #475569; font-size: 0.9rem; text-decoration: none; transition: all 0.2s; }
+.cl-social:hover { background: rgba(19,236,19,0.12); color: #13ec13; }
+.cl-footer-col h5 { font-size: 0.95rem; font-weight: 700; margin-bottom: 1.25rem; color: #0f172a; }
+.cl-footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+.cl-footer-col a { font-size: 0.9rem; color: #64748b; text-decoration: none; transition: color 0.2s; }
+.cl-footer-col a:hover { color: #13ec13; }
+.cl-footer-bottom { border-top: 1px solid #e2e8f0; padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: #64748b; }
+.cl-footer-status { display: flex; align-items: center; gap: 6px; }
+.cl-dot { width: 8px; height: 8px; border-radius: 50%; background: #13ec13; }
+.cl-ping { position: relative; display: inline-flex; width: 8px; height: 8px; }
+.cl-ping::before { content: ''; position: absolute; inset: 0; border-radius: 50%; background: #13ec13; opacity: 0.7; animation: ping 1.4s cubic-bezier(0,0,0.2,1) infinite; }
+.cl-ping::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: #13ec13; }
+@keyframes ping { 0%,100%{transform:scale(1);opacity:.7} 50%{transform:scale(1.8);opacity:0} }
+@media (max-width: 900px) { .cl-nav-links { display: none; } .cl-footer-grid { grid-template-columns: 1fr 1fr; } }

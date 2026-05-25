@@ -1,0 +1,65 @@
+{
+  "activeModels": [
+    {
+      "version": "v2.2",
+      "status": "Activo",
+      "scorecard": "Activa Finc-pag",
+      "modified": "12/10/2023",
+      "action": "Editar"
+    },
+    {
+      "version": "v2.1",
+      "status": "Archivado",
+      "scorecard": "Sistema Auto",
+      "modified": "01/09/2023",
+      "action": "Ver"
+    },
+    {
+      "version": "v2.0",
+      "status": "Archivado",
+      "scorecard": "Juan Perez", 
+      "modified": "15/07/2023",
+      "action": "Ver"
+    }
+  ],
+  "calculationParams": [
+    {
+      "label": "Facturación Electrónica",
+      "value": 40,
+      "tone": "emerald"
+    },
+    {
+      "label": "Billetera vs Débitos",
+      "value": 25,
+      "tone": "teal"
+    },
+    {
+      "label": "Servicios Públicos",
+      "value": 10,
+      "tone": "cyan"
+    },
+    {
+      "label": "Suscripciones Digitales",
+      "value": 15,
+      "tone": "lime"
+    }
+  ],
+  "impactStats": [
+    {
+      "label": "Bajo",
+      "value": "8%",
+      "color": "bg-emerald-500"
+    },
+    {
+      "label": "Medio", 
+      "value": "3%",
+      "color": "bg-amber-400"
+    },
+    {
+      "label": "Alto",
+      "value": "1%",
+      "color": "bg-rose-500"
+    }
+  ]
+}
+

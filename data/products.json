@@ -1,0 +1,319 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Préstamo Kueski Avance",
+      "company": "Kueski",
+      "type": "prestamo",
+      "minAmount": 1000,
+      "maxAmount": 20000,
+      "interestRate": 12.5,
+      "term": "Hasta 24 meses",
+      "benefits": ["Aprobación rápida", "Sin aval", "Desembolso inmediato"],
+      "requirements": ["INE", "Comprobante de ingresos", "Buen historial crediticio"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/qv6uns8v_expires_30_days.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/li4dmi96_expires_30_days.png",
+      "scoreRequired": 650,
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "name": "Crédito Nómina BBVA",
+      "company": "BBVA",
+      "type": "prestamo",
+      "minAmount": 10000,
+      "maxAmount": 750000,
+      "interestRate": 18.9,
+      "term": "Hasta 60 meses",
+      "benefits": ["Tasa preferencial", "Descuento vía nómina", "Sin comisión por apertura"],
+      "requirements": ["Nómina con BBVA", "Antigüedad mínima 6 meses", "Buen historial"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/kutp7x9i_expires_30_days.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/box2_placeholder.png",
+      "scoreRequired": 700,
+      "isActive": true
+    },
+    {
+      "id": "3",
+      "name": "Nómina Directa Banorte",
+      "company": "Banorte",
+      "type": "prestamo",
+      "minAmount": 5000,
+      "maxAmount": 500000,
+      "interestRate": 15.0,
+      "term": "Hasta 48 meses",
+      "benefits": ["Seguro de vida incluido", "Banca móvil", "Cashback en compras"],
+      "requirements": ["Apertura de cuenta", "Nómina domiciliada", "Edad 18-65 años"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/iqs2a1qc_expires_30_days.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/box2_placeholder.png",
+      "scoreRequired": 680,
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "name": "Tarjeta Platinum Amex",
+      "company": "American Express",
+      "type": "tarjeta",
+      "minAmount": 0,
+      "maxAmount": 50000,
+      "interestRate": 45.0,
+      "term": "Pago mínimo mensual",
+      "benefits": ["Acceso a salas VIP", "Concierge 24/7", "Programa de recompensas"],
+      "requirements": ["Comprobante de ingresos > $50,000", "Historial crediticio excelente"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/sfo5hskk_expires_30_days.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/4wmo54z0_expires_30_days.png",
+      "scoreRequired": 740,
+      "isActive": true
+    },
+    {
+      "id": "5",
+      "name": "Tarjeta Nu Cashback",
+      "company": "Nu Bank",
+      "type": "tarjeta",
+      "minAmount": 0,
+      "maxAmount": 30000,
+      "interestRate": 35.0,
+      "term": "Pago mínimo mensual",
+      "benefits": ["Sin anualidad", "App intuitiva", "Control total desde celular"],
+      "requirements": ["Mayor de 18 años", "RFC", "Historial crediticio básico"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/zo9mn7zb_expires_30_days.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/j3pyu61o_expires_30_days.png",
+      "scoreRequired": 600,
+      "isActive": true
+    },
+    {
+      "id": "6",
+      "name": "Tarjeta Oro Santander",
+      "company": "Santander",
+      "type": "tarjeta",
+      "minAmount": 0,
+      "maxAmount": 45000,
+      "interestRate": 38.5,
+      "term": "Revolvente",
+      "benefits": ["Puntos SuperLínea", "Seguro de compras", "Promociones exclusivas"],
+      "requirements": ["Ingresos mínimos $15,000", "Historial 12 meses"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/placeholder-card.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/li4dmi96_expires_30_days.png",
+      "scoreRequired": 670,
+      "isActive": true
+    },
+    {
+      "id": "7",
+      "name": "Préstamo Personal HSBC",
+      "company": "HSBC",
+      "type": "prestamo",
+      "minAmount": 3000,
+      "maxAmount": 400000,
+      "interestRate": 22.5,
+      "term": "Hasta 36 meses",
+      "benefits": ["Preaprobación online", "Sin destino específico", "Refinanciamiento"],
+      "requirements": ["Buro de Crédito positivo", "Comprobantes últimos 3 meses"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/hsbc-loan.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/hsbc-logo.png",
+      "scoreRequired": 660,
+      "isActive": true
+    },
+    {
+      "id": "8",
+      "name": "Seguro de Auto AXA",
+      "company": "AXA",
+      "type": "seguro",
+      "minAmount": 5000,
+      "maxAmount": 150000,
+      "interestRate": 0,
+      "term": "Anual renovable",
+      "benefits": ["Cobertura amplia", "Asistencia 24/7", "Grúa gratis primeras veces"],
+      "requirements": ["Factura del auto", "Licencia vigente", "No siniestros recientes"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/axa-auto.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/axa-logo.png",
+      "scoreRequired": 620,
+      "isActive": true
+    },
+    {
+      "id": "9",
+      "name": "Seguro de Vida MetLife",
+      "company": "MetLife",
+      "type": "seguro",
+      "minAmount": 10000,
+      "maxAmount": 1000000,
+      "interestRate": 0,
+      "term": "Hasta 30 años",
+      "benefits": ["Cobertura por enfermedad", "Ahorro para retiro", "Beneficiarios múltiples"],
+      "requirements": ["Examen médico básico", "Identificación oficial"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/metlife-life.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/metlife-logo.png",
+      "scoreRequired": 580,
+      "isActive": true
+    },
+    {
+      "id": "10",
+      "name": "Hipoteca Infonavit",
+      "company": "Infonavit",
+      "type": "hipotecario",
+      "minAmount": 500000,
+      "maxAmount": 2500000,
+      "interestRate": 10.45,
+      "term": "Hasta 20 años",
+      "benefits": ["Tasa fija", "Subsidio posible", "Seguro hipotecario incluido"],
+      "requirements": ["Puntaje Infonavit mínimo", "Empleo formal", "Avalúo favorable"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/infonavit-home.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/infonavit-logo.png",
+      "scoreRequired": 720,
+      "isActive": true
+    },
+    {
+      "id": "11",
+      "name": "Crédito Hipotecario Banamex",
+      "company": "Citibanamex",
+      "type": "hipotecario",
+      "minAmount": 800000,
+      "maxAmount": 5000000,
+      "interestRate": 11.2,
+      "term": "Hasta 30 años",
+      "benefits": ["Enganche desde 10%", "Puntos Banamex", "Refinanciamiento"],
+      "requirements": ["Ingresos $30,000+", "Historial 24 meses", "Avalúo banco"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/banamex-mortgage.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/banamex-logo.png",
+      "scoreRequired": 750,
+      "isActive": true
+    },
+    {
+      "id": "12",
+      "name": "Tarjeta Afore XXI Banorte",
+      "company": "Banorte",
+      "type": "tarjeta",
+      "minAmount": 0,
+      "maxAmount": 25000,
+      "interestRate": 32.0,
+      "term": "Revolvente",
+      "benefits": ["Aportaciones voluntarias", "Cashback en Afore", "App integrada"],
+      "requirements": ["Cuenta Banorte", "Edad laboral"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/banorte-afore.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/banorte-logo.png",
+      "scoreRequired": 640,
+      "isActive": true
+    },
+    {
+      "id": "13",
+      "name": "Seguro Dental GNP",
+      "company": "Grupo Nacional Provincial",
+      "type": "seguro",
+      "minAmount": 2000,
+      "maxAmount": 50000,
+      "interestRate": 0,
+      "term": "Anual",
+      "benefits": ["100% cobertura consultas", "Rayos X gratis", "Límites altos"],
+      "requirements": ["Identificación", "Formulario"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/gnp-dental.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/gnp-logo.png",
+      "scoreRequired": 550,
+      "isActive": true
+    },
+    {
+      "id": "14",
+      "name": "Préstamo Libre Credijusto",
+      "company": "Credijusto",
+      "type": "prestamo",
+      "minAmount": 50000,
+      "maxAmount": 2000000,
+      "interestRate": 28.0,
+      "term": "Hasta 12 meses",
+      "benefits": ["Para PyMEs", "Aprobación 24hrs", "Sin garantías"],
+      "requirements": ["Facturación comprobada", "Antigüedad 6 meses"],
+      "imageUrl": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/credijusto.png",
+      "companyLogo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/credijusto-logo.png",
+      "scoreRequired": 710,
+      "isActive": true
+    }
+  ],
+  "productTypes": [
+    {
+      "id": "tarjeta",
+      "name": "Tarjetas de Crédito",
+      "icon": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/sfo5hskk_expires_30_days.png",
+      "count": 4
+    },
+    {
+      "id": "prestamo",
+      "name": "Préstamos Personales",
+      "icon": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/zo9mn7zb_expires_30_days.png",
+      "count": 5
+    },
+    {
+      "id": "seguro",
+      "name": "Seguros",
+      "icon": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/axa-insurance.png",
+      "count": 3
+    },
+    {
+      "id": "hipotecario",
+      "name": "Hipotecarios",
+      "icon": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/infonavit-home.png",
+      "count": 2
+    }
+  ],
+  "companies": [
+    {
+      "id": "1",
+      "name": "American Express",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/4wmo54z0_expires_30_days.png",
+      "rating": 4.5,
+      "activeProducts": 1
+    },
+    {
+      "id": "2",
+      "name": "Nu Bank",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/j3pyu61o_expires_30_days.png",
+      "rating": 4.8,
+      "activeProducts": 1
+    },
+    {
+      "id": "3",
+      "name": "Santander",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/santander-logo.png",
+      "rating": 4.2,
+      "activeProducts": 1
+    },
+    {
+      "id": "4",
+      "name": "BBVA",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/bbva-logo.png",
+      "rating": 4.3,
+      "activeProducts": 1
+    },
+    {
+      "id": "5",
+      "name": "Kueski",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/kueski-logo.png",
+      "rating": 4.0,
+      "activeProducts": 1
+    },
+    {
+      "id": "6",
+      "name": "Banorte",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/banorte-logo.png",
+      "rating": 4.1,
+      "activeProducts": 2
+    },
+    {
+      "id": "7",
+      "name": "HSBC",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/hsbc-logo.png",
+      "rating": 4.4,
+      "activeProducts": 1
+    },
+    {
+      "id": "8",
+      "name": "AXA Seguros",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/axa-logo.png",
+      "rating": 4.6,
+      "activeProducts": 1
+    },
+    {
+      "id": "9",
+      "name": "MetLife",
+      "logo": "https://storage.googleapis.com/tagjs-prod.appspot.com/v1/mzSgd5r7UR/metlife-logo.png",
+      "rating": 4.7,
+      "activeProducts": 1
+    }
+  ]
+}

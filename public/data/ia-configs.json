@@ -1,0 +1,122 @@
+{
+  "versions": [
+    {
+      "id": "v2.3",
+      "name": "Scoring Avanzado Q4 2024",
+      "status": "published",
+      "createdAt": "2024-10-12T10:00:00Z",
+      "publishedAt": "2024-10-15T14:30:00Z",
+      "author": "Ana López - Risk Manager",
+      "ponderations": {
+        "facturacion": 0.40,
+        "billetera": 0.25,
+        "servicios": 0.10,
+        "suscripciones": 0.15,
+        "transacciones": 0.05,
+        "pagos": 0.03,
+        "score_digital": 0.02
+      },
+      "thresholds": {
+        "bajo": 0.3,
+        "medio": 0.6,
+        "alto": 1.0
+      },
+      "variables": [
+        { "name": "facturacion", "label": "Facturación Electrónica", "type": "financial" },
+        { "name": "billetera", "label": "Billetera vs Débitos", "type": "behavioral" },
+        { "name": "servicios", "label": "Servicios Públicos", "type": "financial" },
+        { "name": "suscripciones", "label": "Suscripciones Digitales", "type": "behavioral" },
+        { "name": "transacciones", "label": "Volumen Transacciones", "type": "activity" },
+        { "name": "pagos", "label": "Historial Pagos", "type": "credit" },
+        { "name": "score_digital", "label": "Score Digital Global", "type": "composite" }
+      ]
+    },
+    {
+      "id": "v2.2",
+      "name": "Borrador Optimización Pagos",
+      "status": "draft",
+      "createdAt": "2024-10-05T09:15:00Z",
+      "author": "Sistema Automático",
+      "ponderations": {
+        "facturacion": 0.35,
+        "billetera": 0.20,
+        "servicios": 0.15,
+        "suscripciones": 0.15,
+        "transacciones": 0.08,
+        "pagos": 0.05,
+        "score_digital": 0.02
+      },
+      "thresholds": {
+        "bajo": 0.25,
+        "medio": 0.55,
+        "alto": 0.95
+      },
+      "variables": [
+        { "name": "facturacion", "label": "Facturación Electrónica", "type": "financial" },
+        { "name": "billetera", "label": "Billetera vs Débitos", "type": "behavioral" },
+        { "name": "servicios", "label": "Servicios Públicos", "type": "financial" },
+        { "name": "suscripciones", "label": "Suscripciones Digitales", "type": "behavioral" },
+        { "name": "transacciones", "label": "Volumen Transacciones", "type": "activity" },
+        { "name": "pagos", "label": "Historial Pagos", "type": "credit" },
+        { "name": "score_digital", "label": "Score Digital Global", "type": "composite" }
+      ]
+    },
+    {
+      "id": "v2.1",
+      "name": "Modelo Q3 2024",
+      "status": "draft",
+      "createdAt": "2024-09-01T16:45:00Z",
+      "author": "Juan Pérez",
+      "ponderations": {
+        "facturacion": 0.45,
+        "billetera": 0.22,
+        "servicios": 0.12,
+        "suscripciones": 0.12,
+        "transacciones": 0.04,
+        "pagos": 0.03,
+        "score_digital": 0.02
+      },
+      "thresholds": {
+        "bajo": 0.35,
+        "medio": 0.65,
+        "alto": 1.05
+      },
+      "variables": [
+        { "name": "facturacion", "label": "Facturación Electrónica", "type": "financial" },
+        { "name": "billetera", "label": "Billetera vs Débitos", "type": "behavioral" },
+        { "name": "servicios", "label": "Servicios Públicos", "type": "financial" },
+        { "name": "suscripciones", "label": "Suscripciones Digitales", "type": "behavioral" },
+        { "name": "transacciones", "label": "Volumen Transacciones", "type": "activity" },
+        { "name": "pagos", "label": "Historial Pagos", "type": "credit" },
+        { "name": "score_digital", "label": "Score Digital Global", "type": "composite" }
+      ]
+    }
+  ],
+  "sampleUsers": [
+    {"id": "user1", "name": "María González", "rawData": {"facturacion": 0.8, "billetera": 0.6, "servicios": 0.9, "suscripciones": 0.7, "transacciones": 0.5, "pagos": 1.0, "score_digital": 0.75}},
+    {"id": "user2", "name": "Carlos Ramírez", "rawData": {"facturacion": 0.7, "billetera": 0.4, "servicios": 0.8, "suscripciones": 0.5, "transacciones": 0.3, "pagos": 0.9, "score_digital": 0.6}},
+    {"id": "user3", "name": "Laura Martínez", "rawData": {"facturacion": 0.9, "billetera": 0.8, "servicios": 1.0, "suscripciones": 0.9, "transacciones": 0.7, "pagos": 1.0, "score_digital": 0.85}},
+    {"id": "user4", "name": "Pedro López", "rawData": {"facturacion": 0.6, "billetera": 0.5, "servicios": 0.7, "suscripciones": 0.6, "transacciones": 0.4, "pagos": 0.8, "score_digital": 0.55}},
+    {"id": "user5", "name": "Sofía Herrera", "rawData": {"facturacion": 0.4, "billetera": 0.3, "servicios": 0.5, "suscripciones": 0.4, "transacciones": 0.2, "pagos": 0.6, "score_digital": 0.35}},
+    {"id": "user6", "name": "Diego Vargas", "rawData": {"facturacion": 0.85, "billetera": 0.7, "servicios": 0.95, "suscripciones": 0.8, "transacciones": 0.6, "pagos": 0.95, "score_digital": 0.8}},
+    {"id": "user7", "name": "Ana Torres", "rawData": {"facturacion": 0.5, "billetera": 0.4, "servicios": 0.6, "suscripciones": 0.5, "transacciones": 0.3, "pagos": 0.7, "score_digital": 0.45}},
+    {"id": "user8", "name": "Juan Castro", "rawData": {"facturacion": 0.75, "billetera": 0.65, "servicios": 0.85, "suscripciones": 0.75, "transacciones": 0.5, "pagos": 0.9, "score_digital": 0.7}},
+    {"id": "user9", "name": "Carmen Ruiz", "rawData": {"facturacion": 0.3, "billetera": 0.2, "servicios": 0.4, "suscripciones": 0.3, "transacciones": 0.1, "pagos": 0.5, "score_digital": 0.25}},
+    {"id": "user10", "name": "Miguel Ángel", "rawData": {"facturacion": 0.95, "billetera": 0.9, "servicios": 1.0, "suscripciones": 0.95, "transacciones": 0.8, "pagos": 1.0, "score_digital": 0.9}},
+    {"id": "user11", "name": "Valeria Santos", "rawData": {"facturacion": 0.55, "billetera": 0.45, "servicios": 0.65, "suscripciones": 0.55, "transacciones": 0.35, "pagos": 0.75, "score_digital": 0.5}},
+    {"id": "user12", "name": "Roberto Jiménez", "rawData": {"facturacion": 0.65, "billetera": 0.55, "servicios": 0.75, "suscripciones": 0.65, "transacciones": 0.45, "pagos": 0.85, "score_digital": 0.6}},
+    {"id": "user13", "name": "Patricia Moreno", "rawData": {"facturacion": 0.45, "billetera": 0.35, "servicios": 0.55, "suscripciones": 0.45, "transacciones": 0.25, "pagos": 0.65, "score_digital": 0.4}},
+    {"id": "user14", "name": "Andrés Silva", "rawData": {"facturacion": 0.8, "billetera": 0.75, "servicios": 0.9, "suscripciones": 0.8, "transacciones": 0.65, "pagos": 0.95, "score_digital": 0.75}},
+    {"id": "user15", "name": "Elena Ortiz", "rawData": {"facturacion": 0.7, "billetera": 0.6, "servicios": 0.8, "suscripciones": 0.7, "transacciones": 0.5, "pagos": 0.9, "score_digital": 0.65}},
+    {"id": "user16", "name": "Felipe Navarro", "rawData": {"facturacion": 0.35, "billetera": 0.25, "servicios": 0.45, "suscripciones": 0.35, "transacciones": 0.15, "pagos": 0.55, "score_digital": 0.3}},
+    {"id": "user17", "name": "Isabel Mendoza", "rawData": {"facturacion": 0.9, "billetera": 0.85, "servicios": 1.0, "suscripciones": 0.9, "transacciones": 0.75, "pagos": 1.0, "score_digital": 0.85}},
+    {"id": "user18", "name": "Óscar Delgado", "rawData": {"facturacion": 0.6, "billetera": 0.5, "servicios": 0.7, "suscripciones": 0.6, "transacciones": 0.4, "pagos": 0.8, "score_digital": 0.55}},
+    {"id": "user19", "name": "Raquel Vega", "rawData": {"facturacion": 0.5, "billetera": 0.4, "servicios": 0.6, "suscripciones": 0.5, "transacciones": 0.3, "pagos": 0.7, "score_digital": 0.45}},
+    {"id": "user20", "name": "Sergio Blanco", "rawData": {"facturacion": 0.85, "billetera": 0.8, "servicios": 0.95, "suscripciones": 0.85, "transacciones": 0.7, "pagos": 0.98, "score_digital": 0.82}},
+    {"id": "user21", "name": "Teresa Romero", "rawData": {"facturacion": 0.4, "billetera": 0.3, "servicios": 0.5, "suscripciones": 0.4, "transacciones": 0.2, "pagos": 0.6, "score_digital": 0.35}},
+    {"id": "user22", "name": "Uriel Campos", "rawData": {"facturacion": 0.75, "billetera": 0.7, "servicios": 0.85, "suscripciones": 0.75, "transacciones": 0.55, "pagos": 0.92, "score_digital": 0.72}},
+    {"id": "user23", "name": "Verónica Salazar", "rawData": {"facturacion": 0.65, "billetera": 0.55, "servicios": 0.75, "suscripciones": 0.65, "transacciones": 0.45, "pagos": 0.85, "score_digital": 0.62}},
+    {"id": "user24", "name": "Wilmer Acosta", "rawData": {"facturacion": 0.95, "billetera": 0.9, "servicios": 1.0, "suscripciones": 0.95, "transacciones": 0.85, "pagos": 1.0, "score_digital": 0.92}},
+    {"id": "user25", "name": "Ximena Pineda", "rawData": {"facturacion": 0.55, "billetera": 0.45, "servicios": 0.65, "suscripciones": 0.55, "transacciones": 0.35, "pagos": 0.75, "score_digital": 0.52}}
+  ]
+}
